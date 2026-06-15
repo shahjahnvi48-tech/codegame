@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>🎮 Build the Foundation</h1>
+
+<p>
+Which tag contains everything visible on a webpage?
+</p>
+
+<button onclick="correct()">
+&lt;body&gt;
+</button>
+
+<br><br>
+
+<button onclick="wrong()">
+&lt;head&gt;
+</button>
+
+<br><br>
+
+<button onclick="wrong()">
+&lt;title&gt;
+</button>
+
+</div>
+
+<script>
+
+function correct(){
+    alert("Correct! The Kingdom Foundation is Strong!");
+    window.location.href="battle1.html";
+}
+
+function wrong(){
+    alert("Wrong Answer! Try Again.");
+}
+
+</script>
+
+</body>
+</html>

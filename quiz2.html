@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz 2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="status">
+🏆 XP: 100 | ❤️ Lives: 3 | 🗺️ Chapter 2
+</div>
+
+<h1>📜 Chapter 2 Quiz</h1>
+
+<h2>
+Which HTML tag creates the largest heading?
+</h2>
+
+<button onclick="checkAnswer('h1')">
+&lt;h1&gt;
+</button>
+
+<br><br>
+
+<button onclick="checkAnswer('h3')">
+&lt;h3&gt;
+</button>
+
+<br><br>
+
+<button onclick="checkAnswer('h6')">
+&lt;h6&gt;
+</button>
+
+<br><br>
+
+<p id="result"></p>
+
+</div>
+
+<script>
+
+function checkAnswer(answer){
+
+    if(answer === "h1"){
+
+        document.getElementById("result").innerHTML =
+        "✅ Correct!";
+
+        setTimeout(function(){
+
+            window.location.href = "battle2.html";
+
+        },1000);
+
+    }
+    else{
+
+        document.getElementById("result").innerHTML =
+        "❌ Wrong! Try Again.";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

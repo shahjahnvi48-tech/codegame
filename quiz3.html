@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz 3</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="status">
+🏆 XP: 250 | ❤️ Lives: 3 | 🗺️ Chapter 3
+</div>
+
+<h1>❓ Chapter 3 Quiz</h1>
+
+<h2 id="question">
+Which HTML tag creates a hyperlink?
+</h2>
+
+<div id="options">
+
+<button onclick="checkAnswer('a')">
+&lt;a&gt;
+</button>
+
+<br><br>
+
+<button onclick="checkAnswer('img')">
+&lt;img&gt;
+</button>
+
+<br><br>
+
+<button onclick="checkAnswer('p')">
+&lt;p&gt;
+</button>
+
+</div>
+
+<p id="result"></p>
+
+</div>
+
+<script>
+
+function checkAnswer(answer){
+
+    if(answer === "a"){
+
+        document.getElementById("result").innerHTML =
+        "✅ Correct! The portal has been restored.";
+
+        setTimeout(function(){
+
+            window.location.href = "battle3.html";
+
+        },1500);
+
+    }
+
+    else{
+
+        document.getElementById("result").innerHTML =
+        "❌ Wrong Answer! Try Again.";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

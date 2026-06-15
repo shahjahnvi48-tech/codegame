@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Kingdom Boss Battle</title>
+<link rel="stylesheet" href="battle1.css">
+</head>
+
+<body>
+
+<h1>⚔️ HTML KINGDOM BOSS BATTLE ⚔️</h1>
+
+<div id="log">
+Defeat the Structure Monster using your HTML knowledge!
+</div>
+
+<div class="arena">
+
+    <!-- PLAYER -->
+    <div class="card" id="playerCard">
+
+        <h2>🧑 HERO</h2>
+
+        <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="Hero">
+
+        <div class="hpBox">
+            <div class="hpBar playerBar" id="playerHp"></div>
+        </div>
+
+        <p id="playerText">100 HP</p>
+
+    </div>
+
+    <div class="vs">VS</div>
+
+    <!-- ENEMY -->
+    <div class="card" id="enemyCard">
+
+        <h2>👹 STRUCTURE MONSTER</h2>
+
+        <img src="https://cdn-icons-png.flaticon.com/512/188/188987.png" alt="Monster">
+
+        <div class="hpBox">
+            <div class="hpBar enemyBar" id="enemyHp"></div>
+        </div>
+
+        <p id="enemyText">125 HP</p>
+
+    </div>
+
+</div>
+
+<div class="questionBox">
+
+    <h2 id="question">
+        Loading Question...
+    </h2>
+
+    <button class="option" id="btn1"></button>
+    <button class="option" id="btn2"></button>
+    <button class="option" id="btn3"></button>
+
+</div>
+
+<script src="battle1.js">
+    
+</script>
+
+</body>
+</html>

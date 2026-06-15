@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Puzzle 3 - Lost Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="status">
+🏆 XP: 250 | ❤️ Lives: 3 | 🗺️ Chapter 3
+</div>
+
+<h1>🧩 Puzzle 3: Restore the Lost Portal</h1>
+
+<p>
+Drag the HTML pieces into the correct order to rebuild the portal page.
+</p>
+
+<div id="pieces">
+
+<div class="piece" draggable="true" id="p">
+&lt;p&gt;
+</div>
+
+<div class="piece" draggable="true" id="img">
+&lt;img&gt;
+</div>
+
+<div class="piece" draggable="true" id="/a">
+&lt;/a&gt;
+</div>
+
+<div class="piece" draggable="true" id="a">
+&lt;a&gt;
+</div>
+
+<div class="piece" draggable="true" id="/p">
+&lt;/p&gt;
+</div>
+
+</div>
+
+<h2>Drop Here</h2>
+
+<div id="dropzone"></div>
+
+<br>
+
+<button id="checkBtn">
+Check Answer
+</button>
+
+</div>
+
+<script>
+
+let dragged;
+
+let pieces = document.querySelectorAll(".piece");
+let dropzone = document.getElementById("dropzone");
+
+pieces.forEach(piece => {
+
+    piece.addEventListener("dragstart", function(){
+        dragged = this;
+    });
+
+});
+
+dropzone.addEventListener("dragover", function(e){
+    e.preventDefault();
+});
+
+dropzone.addEventListener("drop", function(e){
+    e.preventDefault();
+    dropzone.appendChild(dragged);
+});
+
+document.getElementById("checkBtn").addEventListener("click", function(){
+
+    let tags = dropzone.querySelectorAll(".piece");
+
+    if(tags.length !== 5){
+
+        alert("Place all pieces first!");
+        return;
+
+    }
+
+    let answer =
+    tags[0].id +
+    tags[1].id +
+    tags[2].id +
+    tags[3].id +
+    tags[4].id;
+
+    if(answer === "aimg/ap/p"){
+
+        alert("🏆 Portal Restored!");
+
+        window.location.href = "quiz3.html";
+
+    }else{
+
+        alert("❌ Wrong Order! Try Again.");
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

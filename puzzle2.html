@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Puzzle 2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="status">
+🏆 XP: 100 | ❤️ Lives: 3 | 🗺️ Chapter 2
+</div>
+
+<h1>🧩 Puzzle 2: Rebuild the King's Message</h1>
+
+<p>
+Drag the HTML tags into the correct order.
+</p>
+
+<div id="pieces">
+
+<div class="piece" draggable="true" id="h2">
+&lt;h2&gt;
+</div>
+
+<div class="piece" draggable="true" id="h1">
+&lt;h1&gt;
+</div>
+
+<div class="piece" draggable="true" id="p">
+&lt;p&gt;
+</div>
+
+<div class="piece" draggable="true" id="/p">
+&lt;/p&gt;
+</div>
+
+<div class="piece" draggable="true" id="h3">
+&lt;h3&gt;
+</div>
+
+<div class="piece" draggable="true" id="/h3">
+&lt;/h3&gt;
+</div>
+
+</div>
+
+<h2>Drop Here</h2>
+
+<div id="dropzone"></div>
+
+<br>
+
+<button id="checkBtn">
+Check Answer
+</button>
+
+</div>
+
+<script>
+
+let dragged;
+
+let pieces = document.querySelectorAll(".piece");
+let dropzone = document.getElementById("dropzone");
+
+pieces.forEach(piece => {
+
+    piece.addEventListener("dragstart", function(){
+        dragged = this;
+    });
+
+});
+
+dropzone.addEventListener("dragover", function(e){
+    e.preventDefault();
+});
+
+dropzone.addEventListener("drop", function(e){
+    e.preventDefault();
+    dropzone.appendChild(dragged);
+});
+
+document.getElementById("checkBtn").addEventListener("click", function(){
+
+    let tags = dropzone.querySelectorAll(".piece");
+
+    if(tags.length !== 6){
+
+        alert("Place all tags first!");
+        return;
+
+    }
+
+    let answer =
+    tags[0].id +
+    tags[1].id +
+    tags[2].id +
+    tags[3].id +
+    tags[4].id +
+    tags[5].id;
+
+    if(answer === "h1h2h3p/p/h3"){
+
+        alert("🏆 Correct! The King's Message is restored!");
+
+        window.location.href = "battle2.html";
+
+    }else{
+
+        alert("❌ Wrong Order! Try Again.");
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

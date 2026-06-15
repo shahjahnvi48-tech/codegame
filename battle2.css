@@ -1,0 +1,89 @@
+body{
+    background:linear-gradient(135deg,#1e1b4b,#312e81,#581c87);
+    color:white;
+    text-align:center;
+    font-family:Arial,sans-serif;
+    padding:20px;
+}
+
+h1{
+    color:gold;
+}
+
+#log{
+    font-size:22px;
+    color:gold;
+    margin-bottom:20px;
+}
+
+.arena{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#111827;
+    border:3px solid gold;
+    border-radius:20px;
+    width:280px;
+    padding:20px;
+}
+
+.card img{
+    width:140px;
+    height:140px;
+}
+
+.vs{
+    font-size:60px;
+    font-weight:bold;
+}
+
+.hpBox{
+    width:100%;
+    height:25px;
+    background:#333;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.hpBar{
+    height:100%;
+    width:100%;
+}
+
+.playerBar{
+    background:limegreen;
+}
+
+.enemyBar{
+    background:red;
+}
+
+.questionBox{
+    margin-top:40px;
+}
+
+.option{
+    padding:12px 20px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    background:orange;
+    color:white;
+    font-size:18px;
+}
+
+.shake{
+    animation:shake .4s;
+}
+
+@keyframes shake{
+0%{transform:translateX(0);}
+25%{transform:translateX(-10px);}
+50%{transform:translateX(10px);}
+75%{transform:translateX(-10px);}
+100%{transform:translateX(0);}
+}

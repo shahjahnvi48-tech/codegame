@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Kingdom Certificate</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    background:#1e293b;
+    font-family:"Times New Roman", serif;
+}
+
+.certificate{
+    width:900px;
+    max-width:90%;
+    margin:40px auto;
+    background:#fffdf5;
+    border:15px solid gold;
+    padding:50px;
+    text-align:center;
+    position:relative;
+}
+
+.certificate::before{
+    content:"";
+    position:absolute;
+    top:15px;
+    left:15px;
+    right:15px;
+    bottom:15px;
+    border:3px solid #b8860b;
+}
+
+h1{
+    color:#b8860b;
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+h2{
+    color:#8b4513;
+    font-size:34px;
+}
+
+.awarded{
+    font-size:22px;
+    margin-top:30px;
+}
+
+.name{
+    font-size:42px;
+    color:#1e3a8a;
+    font-weight:bold;
+    margin:25px 0;
+    border-bottom:2px solid black;
+    display:inline-block;
+    padding:10px 50px;
+}
+
+.course{
+    font-size:28px;
+    color:#8b4513;
+    margin:20px 0;
+}
+
+.skills{
+    margin-top:25px;
+    font-size:20px;
+    line-height:2;
+}
+
+.badge{
+    margin-top:25px;
+    font-size:28px;
+    color:darkgreen;
+    font-weight:bold;
+}
+
+.footer{
+    display:flex;
+    justify-content:space-between;
+    margin-top:60px;
+}
+
+.sign{
+    text-align:center;
+    width:250px;
+}
+
+.line{
+    border-top:2px solid black;
+    margin-bottom:10px;
+}
+
+button{
+    margin-top:40px;
+    padding:15px 30px;
+    font-size:18px;
+    background:green;
+    color:white;
+    border:none;
+    border-radius:10px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="certificate">
+
+<h1>🏆 CERTIFICATE OF COMPLETION 🏆</h1>
+
+<h2>HTML Kingdom</h2>
+
+<p class="awarded">
+This certificate is proudly awarded to
+</p>
+
+<div class="name">
+Hero Developer
+</div>
+
+<p class="awarded">
+for successfully completing all challenges of
+</p>
+
+<div class="course">
+HTML Kingdom Training Program
+</div>
+
+<div class="skills">
+
+✅ HTML Structure<br>
+
+✅ Headings & Paragraphs<br>
+
+✅ Links & Images<br>
+
+✅ Portal Restoration Mission<br>
+
+✅ Monster Battles Completed
+
+</div>
+
+<div class="badge">
+🏅 Title Earned: HTML HERO
+</div>
+
+<p style="margin-top:30px;font-size:20px;">
+Total XP Earned: <b>500 XP</b>
+</p>
+
+<p style="font-size:20px;">
+Date: <span id="date"></span>
+</p>
+
+<div class="footer">
+
+<div class="sign">
+<div class="line"></div>
+King of HTML Kingdom
+</div>
+
+<div class="sign">
+<div class="line"></div>
+Hero Developer
+</div>
+
+</div>
+
+<button onclick="enterForest()">
+🌲 Enter CSS Forest
+</button>
+
+</div>
+
+<script>
+
+document.getElementById("date").innerHTML =
+new Date().toLocaleDateString();
+
+function enterForest(){
+    window.location.href="css-story1.html";
+}
+
+</script>
+
+</body>
+</html>
